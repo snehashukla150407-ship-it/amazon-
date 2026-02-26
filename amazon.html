@@ -1,0 +1,673 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>amazon</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <style>
+        *{
+    margin: 0;
+    padding: 0;
+    border: border-box;
+    border: 1.5px solid transparent;
+    font-family: Arial, Helvetica, sans-serif;
+    /* background-color: rgb(232, 175, 149); */
+}
+/* navigation bar */
+.navbar{
+    height: 60px;
+    width: 100vw;
+    background-color: #151D28;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    color: white;
+}
+.logo{
+    height: 50px;
+    width: 120px;
+    background-image: url("https://static.dezeen.com/uploads/2025/05/amazon-rebrand-2025_dezeen_2364_col_1-1.jpg");
+    background-size: cover;
+}  
+.address{
+    display: flex;
+    height: 50px;
+    width: 100px;
+    flex-wrap: wrap;
+    align-items: center;
+}
+#deliver{
+    font-size: 1rem;
+    color: #cccccc;
+    margin-top: 6px;
+    margin-left: 22px;
+}
+#country{
+    font-size: 1.25rem;
+    color: #FFFFFF;
+    margin-bottom: 4px;
+}
+.shine:hover{
+    border: 1.5px solid white;
+}
+.searchbar{
+    /* background-color: orange; */
+    border: none;
+    height: 50px;
+    width: 600px;
+    display: flex;
+    justify-content: space-evenly;
+    
+}
+.search-option{
+    color: #0f1111;
+    background-color: rgb(187, 179, 179);
+    border-top-left-radius: 4px;
+    border-bottom-left-radius: 4px;
+    width: 50px;
+    font-size: 1rem;
+}
+.search{
+    width: 100%;
+    font-size: 1.25rem;
+}
+.search-icon{
+    width: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-top-right-radius: 4px;
+    border-bottom-right-radius: 4px;
+    background-color: rgb(255, 145, 0);
+    font-size: 1.25rem;
+}
+.box{
+    width: 50px;
+    display: flex;
+    height: 50px;
+    justify-content: center;
+    align-items: center ;
+}
+.flag{
+    width: 22px;
+    height: 16px;
+    background-image: url("https://www.shutterstock.com/image-vector/india-flag-official-colors-aspect-260nw-1037391514.jpg");
+    background-size: cover;
+}
+.arrow{
+    background-color:#0f1111;
+    width: 4px;
+    opacity: 0.75; 
+}
+.arrow-logo{
+    width: 4px;
+    color: #cccccc;
+} 
+.glow:active{
+    border: 1.5px solid orange;
+}
+.one{
+    font-size:0.8rem
+}
+.two{
+    font-size: 1 rem;
+    font-weight: 700;
+}
+.cart{
+    width: 90px;
+    display: flex;
+    height: 50px;
+    align-items: baseline;
+}
+.cart-icon{
+    font-size: 40px;
+}
+.cart-items{
+    font-size: 1rem;
+}
+.b{
+    margin-left: 10px;
+}
+.panel{
+    background-color: #414450;
+    /* opacity: 0.68; */
+    height: 40px;
+    width: 100vw;
+    color: white;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+.panel div{
+    height: 40px;
+    display: flex;
+    align-items: center;
+    margin-left: 5px;
+    margin-right: 5px;
+    padding-left: 5px;
+    padding-right: 5px;
+}
+.hero-photo{
+    background-image: url("https://images-eu.ssl-images-amazon.com/images/G/31/2026/GW/PC/Unrec/Frame_2147205289._CB786510766_.jpg");
+    height: 300px;
+    width: 100vw;
+    background-size: cover;
+    position: relative;
+    bottom: 3px;
+}
+.item{
+    width: 100vw;
+    height: 490px;
+    background-color: rgb(219, 187, 169);
+    position: relative;
+    bottom: 4px;
+    display: flex;
+    flex-wrap: wrap;
+}
+.item1{
+    height: 460px;
+    width: 30%;
+    background-color: aliceblue;
+    display:inline-block;
+    margin-top: 10px;
+    margin-bottom: 5px;
+    margin-left: 30px;
+    margin-right: 10px;
+
+}
+.item2{
+    height: 460px;
+    width: 30%;
+    background-color: aliceblue;
+    display:inline-block;
+    margin-top: 10px;
+    margin-bottom: 5px;
+    margin-left: 10px;
+    margin-right: 10px;
+
+}
+.item3{
+    height: 460px;
+    /* width: 300px; */
+    width: 30%;
+    background-color: aliceblue;
+    display:inline-block;
+    margin-top: 10px;
+    margin-bottom: 5px;
+    margin-left: 10px;
+    margin-right: 10px;
+
+}
+.item4{
+    height: 460px;
+    /* width: 300px; */
+    width: 30%;
+    background-color: aliceblue;
+    display:inline-block;
+    margin-top: 5px;
+    margin-bottom: 5px;
+    margin-left: 30px;
+    margin-right: 10px;
+
+}
+.item5{
+    height: 460px;
+    /* width: 300px; */
+    width: 30%;
+    background-color: aliceblue;
+    display:inline-block;
+    margin-top: 5px;
+    margin-bottom: 5px;
+    margin-left: 10px;
+    margin-right: 10px;
+
+}
+.item6{
+    height: 460px;
+    /* width: 300px; */
+    width: 30%;
+    background-color: aliceblue;
+    display:inline-block;
+    margin-top: 5px;
+    margin-bottom: 5px;
+    margin-left: 10px;
+    margin-right: 10px;
+}
+.section{
+    display: flex;
+    justify-content: space-evenly;
+    margin-left: 20px;
+    margin-right: 10px;
+}
+.sec{
+    display: inline-block;
+    width: 45%;
+}
+.sec p{
+    display: inline-block;
+}
+.image1{
+    background-image: url("https://images-eu.ssl-images-amazon.com/images/G/31/IMG20/Home/2024/Gateway/BTFGW/PCQC/New/1x/final/186x116_Home_furnishings_2._SY116_CB555624324_.jpg");
+    background-size: cover;
+    height: 100px;
+    width: 150px;
+}
+.image2{
+    background-image: url("https://images-eu.ssl-images-amazon.com/images/G/31/IMG20/Home/2024/Gateway/BTFGW/PCQC/New/1x/final/186x116_Home_decor_1._SY116_CB555624324_.jpg");
+    background-size: cover;
+    height: 100px;
+    width: 150px;
+}
+.image3{
+    background-image: url("https://images-eu.ssl-images-amazon.com/images/G/31/IMG20/Home/2024/Gateway/BTFGW/PCQC/New/1x/final/186x116_Home_storage_1._SY116_CB555624324_.jpg");
+    background-size: cover;
+    height: 100px;
+    width: 150px;
+}
+.image4{
+    background-image: url("https://images-eu.ssl-images-amazon.com/images/G/31/IMG20/Home/2024/Gateway/BTFGW/PCQC/New/1x/final/186x116_Home_lighting_2._SY116_CB555624324_.jpg");
+    background-size: cover;
+    height: 100px;
+    width: 150px;
+}
+.item-headings{
+    margin: 20px 10px 20px 30px;
+}
+.more{
+    margin: 10px 0px 10px 30px;
+    color: blue;
+}
+.image5{
+    background-image:url("https://images-eu.ssl-images-amazon.com/images/G/31/AmazonBusiness/img25/nov/bau/ain/gw/Laptops_186_116_10._SY116_CB777673831_.jpg");
+    background-size: cover;
+    height: 100px;
+    width: 150px;
+}
+.image6{
+    background-image: url("https://images-eu.ssl-images-amazon.com/images/G/31/AmazonBusiness/img25/nov/bau/ain/gw/KitchenAppliances_186_116_10._SY116_CB777673831_.jpg");
+    background-size: cover;
+    height: 100px;
+    width: 150px;
+}
+.image7{
+    background-image: url("https://images-eu.ssl-images-amazon.com/images/G/31/AmazonBusiness/img25/nov/bau/ain/gw/OfficeChairs_186_116_10._SY116_CB777673831_.jpg");
+    background-size: cover;
+    height: 100px;
+    width: 150px;
+}
+.image8{
+    background-image: url("https://images-eu.ssl-images-amazon.com/images/G/31/AmazonBusiness/img25/dec/bau/ain/gw/ABdelivery_186_116._SY116_CB776314701_.jpg");
+    background-size: cover;
+    height: 100px;
+    width: 150px;
+}
+.image9{
+    background-image: url("https://images-eu.ssl-images-amazon.com/images/G/31/IMG15/Irfan/GATEWAY/MSO/Appliances-QC-PC-186x116--B08RDL6H79._SY116_CB667322346_.jpg");
+    background-size: cover;
+    height: 100px;
+    width: 150px;
+}
+.image10{
+    background-image: url("https://images-eu.ssl-images-amazon.com/images/G/31/IMG15/Irfan/GATEWAY/MSO/Appliances-QC-PC-186x116--B08345R1ZW._SY116_CB667322346_.jpg");
+    background-size: cover;
+    height: 100px;
+    width: 150px;
+}
+.image11{
+    background-image: url("https://images-eu.ssl-images-amazon.com/images/G/31/IMG15/Irfan/GATEWAY/MSO/Appliances-QC-PC-186x116--B07G5J5FYP._SY116_CB667322346_.jpg");
+    background-size: cover;
+    height: 100px;
+    width: 150px;
+}
+.image12{
+    background-image: url("https://images-eu.ssl-images-amazon.com/images/G/31/IMG15/Irfan/GATEWAY/MSO/186x116---wm._SY116_CB667322346_.jpg");
+    background-size: cover;
+    height: 100px;
+    width: 150px;
+}
+.personalise{
+    height: 250px;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.border-persnalise{
+    height: 200px;
+    width: 99%;
+    border-radius: 15px;
+    border: 3px solid rgb(219, 187, 169);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.see-more{
+    width: 98%;
+}
+.see-more-content{
+    width: 100%;
+    text-align: center;
+    margin-bottom: 10px;
+}
+.text{
+    font-size: 35px;
+}
+.see-more-content button{
+    height: 40px;
+    background-color: rgb(255, 212, 21);
+    font-size: 20px;
+    font-weight: 500;
+    padding: 10px 25px 10px 25px;
+    border-radius: 25px;
+}
+.back-to-top{
+    background-color: #37475A;
+    color: #FFFFFF;
+    height: 60px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 1rem;
+}
+.footer{
+    background-color: #151D28;
+    color: #FFFFFF;
+    opacity: 0.89; 
+    display: flex;
+    justify-content: space-around;
+}
+.footer p{
+    color: #DDDDDD;
+}
+.footer-div{
+    margin-top: 20px;
+    margin-bottom: 40px;
+}
+.footer-div h2{
+    margin:15px 0px 15px 0px;
+}
+.footer-div p{
+    margin-top: 10px;
+}
+hr{
+    background-color: #37475A;
+    height: 1px;
+}
+.footer-logo{
+    background-color: #151D28;
+    color:white;
+    height: 100px;
+    opacity: 0.89;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.inner-footer-logo{
+    display: flex;
+}
+.lang{
+    width: 140px;
+    height: 40px;
+    border:1px solid #DDDDDD ;
+    border-radius: 5px;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    color: #DDDDDD;
+}
+.lang p{
+    margin-right: 35px;
+}
+.ic{
+    position: relative;
+    left: 10px;
+}
+    </style>
+</head>
+<body>
+    <header>
+        <!-- navbar -->
+    
+     <div class="navbar">
+        <div class="logo shine"></div>
+        <div class="address shine">
+            <pre id="deliver">Deliver to</pre>
+            <i class="fa-solid fa-location-dot" id="country" ></i>
+            <p id="country" >India</p>
+        </div>
+        <div class="searchbar glow">
+            <select class="search-option">
+                <option>
+                    All
+                </option>
+            </select>
+            <input class="search" placeholder="Search Amazon.in">
+            <div class="search-icon">
+                <i  class="fa-solid fa-magnifying-glass"></i>
+            </div>
+        </div>
+        <div class="box">
+            <div class="shine box">
+                <div class="flag"></div>
+            <div>
+                <p>EN</p>
+            </div>
+            </div>
+            <button class="arrow">
+                <i class="fa-solid fa-caret-down arrow-logo"></i>
+            </button>
+        </div> 
+        <div class="shine b">
+            <p class="one">Hello,sign in</p>
+            <p class="two">Account & lists</p>
+        </div>
+        <div class="shine">
+            <p class="one">Returns</p>
+            <p class="two">& Orders</p>
+        </div>
+        <div class="shine cart">
+            <i class="fa-solid fa-cart-shopping cart-icon"></i>
+            <p class="cart-items">Cart</p>
+        </div>
+     </div>
+    <div class="panel">
+        <div class="shine">
+             <i class="fa-solid fa-bars"></i>
+            <a>All</a>
+        </div>
+        <div class="shine">
+            <a>Fresh</a>
+        </div>
+        <div class="shine">
+            <a>MX Player</a>
+        </div>
+        <div class="shine">
+            <a>Sell</a>
+        </div>
+        <div class="shine">
+            <a>Bestseller</a>
+        </div>
+        <div class="shine">
+            <a>Mobiles</a>
+        </div>
+        <div class="shine">
+            <a>Today's Deal</a>
+        </div>
+        <div class="shine">
+            <a>Customer Service</a>
+        </div>
+        <div class="shine">
+            <a>New Release</a>
+        </div>
+        <div class="shine">
+            <a>Prime</a>
+        </div>
+        <div class="shine">
+            <a>Fashion</a>
+        </div>
+        <div class="shine" >
+            <a>Amazon Pay</a>
+        </div>
+    </div>
+    </header>
+    <main>
+        <div class="hero">
+            <div class="hero-photo"></div>
+    </div>
+    <div class="item">
+        <div class="item1">
+            <div>
+            <h2 class="item-headings">Revamp Your Home in Style</h2>
+            </div>
+            <div>
+                <div class="section">
+                    <div class="sec">
+                        <div class="image1"></div>
+                        <p>Cushion covers,bedsheets and more</p>
+                    </div>
+                    <div class="sec">
+                        <div class="image2"></div>
+                        <p>Figurines,vases and more</p>
+                    </div>
+                </div>
+                <div class="section">
+                    <div class="sec">
+                        <div class="image3"></div>
+                        <p>Home Storage</p>
+                    </div>
+                    <div class="sec">
+                        <div class="image4"></div>
+                        <p>Lighting Solution</p>
+                    </div>
+                </div>
+                <p class="more">Explore All</p>
+            </div>
+        </div>
+        <div class="item2">
+            <div>
+            <h2 class="item-headings">Bulk order discounts + Up to 18% GST savings</h2>
+            </div>
+            <div>
+                <div class="section">
+                    <div class="sec">
+                        <div class="image5"></div>
+                        <p>Up to 45% off | Laptops</p>
+                    </div>
+                    <div class="sec">
+                        <div class="image6"></div>
+                        <p>Up to 60% off | Kitchen appliances</p>
+                    </div>
+                </div>
+                <div class="section">
+                    <div class="sec">
+                        <div class="image7"></div>
+                        <p>Min. 50% off | Office furniture</p>
+                    </div>
+                    <div class="sec">
+                        <div class="image8"></div>
+                        <p>Register using GST, Udyam, FSSAI or BPAN</p>
+                    </div>
+                </div>
+                <p class="more">Explore All</p>
+            </div>
+        </div>
+        <div class="item3">
+            <div>
+            <h2 class="item-headings">Appliances for your home | Up to 55% off</h2>
+            </div>
+            <div>
+                <div class="section">
+                    <div class="sec">
+                        <div class="image9"></div>
+                        <p>Air condiriners</p>
+                    </div>
+                    <div class="sec">
+                        <div class="image10"></div>
+                        <p>Refrigerators</p>
+                    </div>
+                </div>
+                <div class="section">
+                    <div class="sec">
+                        <div class="image11"></div>
+                        <p>Microwave</p>
+                    </div>
+                    <div class="sec">
+                        <div class="image12"></div>
+                        <p>Washing Machine</p>
+                    </div>
+                </div>
+                <p class="more">Explore All</p>
+            </div>
+        </div>
+    </div>
+    <div class="personalise">
+        <div class="border-persnalise">
+            <div class="see-more">
+                <h2 class="see-more-content text">See personalised recommendations</h2>
+                <div class="see-more-content">
+                    <button>Sign in</button>
+                </div>
+                <div class="see-more-content">New customer? <a href="" style="text-decoration: none; font-size: 20px;">Sign in</a></div>
+            </div>
+        </div>
+    </div>
+    </main>
+    <footer>
+        <div class="back-to-top">
+            <p>Back to top</p>
+        </div>
+        <div class="footer">
+             <div class="footer-div">
+                <h2>Get to Know Us</h2>
+                <p>About Amazon</p>
+                <p>Careers</p>
+                <p>Press Releases</p>
+                <p>Amazon Science</p>
+             </div>
+            <div class="footer-div">
+                <h2>Connect with Us</h2>
+                <p>Facebook</p>
+                <p>Twitter</p>
+                <p>Instagram</p>
+            </div>
+            <div class="footer-div">
+                <h2>Make Money with Us</h2>
+                <p>Sell on Amazon</p>
+                <p> Sell under Amazon Accelerator</p>  
+                <p>Protect and Build Your Brand</p>
+                <p>Amazon Global Selling</p>
+                <p>Supply to Amazon</p>
+                <p>Become an Affiliate</p>
+                <p>Fulfilment by Amazon</p>
+                <p>Advertise Your Products</p>
+                <p>Amazon Pay on Merchants</p>
+            </div>
+             <div class="footer-div">
+                <h2>Let Us Help You</h2>
+                <p>Your Account</p>
+                <p>Returns Centre</p>
+                <p>Recalls and Product Safety Alerts</p>
+                <p>100% Purchase Protection</p>
+                <p>Amazon App Download</p>
+                <p>help</p>
+             </div>
+        </div>
+        <hr>
+        <div class="footer-logo">
+            <div class="inner-footer-logo">
+                <div class="logo"></div>
+                <div class="lang">
+                    <i class="fa-solid fa-globe ic"></i>
+                    <p>English</p>
+                </div>
+                <div class="india lang">
+                    <div class="flag ic"></div>
+                    <p>India</p>
+                </div>
+                <div></div>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
